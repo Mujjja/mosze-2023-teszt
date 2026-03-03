@@ -33,5 +33,9 @@ int main()
 
     delete[] b;
 
+    std::cout << "Kiírok valamit" << std::endl;
+
     return 0;
+
+
 }
